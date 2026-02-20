@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="queries.css" />
+    <script
+      src="https://kit.fontawesome.com/03a64a1742.js"
+      crossorigin="anonymous"
+    ></script>
+    <title>Weather Now</title>
+  </head>
+  <body>
+    <header class="main-header">
+      <a class="link-logo" href="/index.html">
+        <img class="img-logo" src="images/sun.png" alt="logo image" />
+        <p class="text-logo">Weather Now</p>
+      </a>
+      <nav class="navigation">
+        <button class="btn-nav nav-description-parent">
+          <i class="fa-solid fa-star icon-small"></i>
+          <p class="text-nav">Favourites</p>
+          <p class="nav-description">Favourite Locations</p>
+        </button>
+        <a class="link-nav nav-description-parent" href="compare/compare.html">
+          <i class="fa-solid fa-up-down icon-small"></i>
+          <p class="text-nav">Compare</p>
+          <p class="nav-description">Compare Locations</p>
+        </a>
+        <a
+          class="link-nav nav-description-parent"
+          href="insights/insights.html"
+        >
+          <i class="fa-regular fa-lightbulb icon-small"></i>
+          <p class="text-nav">Insights</p>
+          <p class="nav-description">View Insights</p>
+        </a>
+        <button class="btn-nav btn-nav-mode">
+          <i class="fa-regular fa-moon"></i>
+        </button>
+        <button class="btn-nav btn-nav-sound">
+          <i class="fa-solid fa-volume"></i>
+        </button>
+        <button class="btn-nav btn-nav-setting">
+          <i class="fa-solid fa-gear icon-small"></i>
+          <p class="text-nav">Units</p>
+          <i class="fa-solid fa-angle-down"></i>
+          <div class="setting">
+            <h3 class="setting-heading-main">Switch to imperial</h3>
+            <div class="setting-border-bottom">
+              <h4 class="setting-heading-secondary">Temperature</h4>
+              <ul class="setting-list">
+                <li class="setting-item setting-item-checked">
+                  <p>Celsius (°C)</p>
+                  <i class="fa-solid fa-check"></i>
+                </li>
+                <li class="setting-item">Fahrenheit (°F)</li>
+              </ul>
+            </div>
+            <div class="setting-border-bottom">
+              <h4 class="setting-heading-secondary">Wind Speed</h4>
+              <ul class="setting-list">
+                <li class="setting-item setting-item-checked">
+                  <p>km/h</p>
+                  <i class="fa-solid fa-check"></i>
+                </li>
+                <li class="setting-item">mph</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="setting-heading-secondary">Precipitation</h4>
+              <ul class="setting-list">
+                <li class="setting-item setting-item-checked">
+                  <p>Millimeters (mm)</p>
+                  <i class="fa-solid fa-check"></i>
+                </li>
+                <li class="setting-item">Inches (in)</li>
+              </ul>
+            </div>
+          </div>
+        </button>
+        <button class="btn-nav btn-nav-menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </nav>
+    </header>
+    <section class="heading-search">
+      <h1 class="main-heading">How's the sky looking today?</h1>
+      <div class="search-bar">
+        <div class="input-search-box">
+          <input
+            class="input-search"
+            type="text"
+            placeholder="Search for a place..."
+          />
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <i class="fa-solid fa-microphone-slash"></i>
+        </div>
+        <div class="search-bar-btns">
+          <button class="btn-search btn-search-search">Search</button>
+          <button class="btn-search">
+            <i class="fa-solid fa-location-crosshairs"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+    <div class="row">
+      <main class="container">
+        <section class="weather-grid">
+          <div class="weather-today">
+            <div class="weather-today-location-date">
+              <p class="weather-today-location">Zagreb, Croatia</p>
+              <p class="weather-today-date">
+                Wednesday, 11 Feb 2026, 11:11:28 am
+              </p>
+            </div>
+            <div class="weather-today-state-temp">
+              <img
+                class="weather-today-state"
+                src="images/icon-rain.webp"
+                alt="rain icon"
+              />
+              <p class="weather-today-temp">8°</p>
+            </div>
+            <i class="fa-regular fa-star icon-favourite-weather-today"></i>
+            <i class="fa-solid fa-certificate star-opacity star-yellow-big"></i>
+            <i
+              class="fa-solid fa-certificate star-opacity star-yellow-small-first"
+            ></i>
+            <i
+              class="fa-solid fa-certificate star-opacity star-yellow-small-second"
+            ></i>
+            <i
+              class="fa-solid fa-certificate star-opacity star-white-first"
+            ></i>
+            <i
+              class="fa-solid fa-certificate star-opacity star-white-second"
+            ></i>
+          </div>
+          <div class="weather-feel weather-grid-item">
+            <p class="weather-text">Feels Like</p>
+            <i class="fa-solid fa-temperature-full icon-feel icon-big"></i>
+            <p class="weather-state">6 °C</p>
+          </div>
+          <div class="weather-humidity weather-grid-item">
+            <p class="weather-text">Humidity</p>
+            <i class="fa-solid fa-droplet icon-humidity icon-big"></i>
+            <p class="weather-state">85 %</p>
+          </div>
+          <div class="weather-wind weather-grid-item">
+            <p class="weather-text">Wind</p>
+            <i class="fa-solid fa-wind icon-wind icon-big"></i>
+            <p class="weather-state">5 km/h</p>
+          </div>
+          <div class="weather-precipitation weather-grid-item">
+            <p class="weather-text">Precipitation</p>
+            <i class="fa-solid fa-cloud-rain icon-precipitation icon-big"></i>
+            <p class="weather-state">0.1 mm</p>
+          </div>
+          <button class="btn-weather-details">Hide Details</button>
+          <div class="weather-sunrise weather-grid-item">
+            <p class="weather-text">Sunrise</p>
+            <i class="fa-solid fa-mountain-sun icon-sunrise icon-big"></i>
+            <p class="weather-state">07:04 am</p>
+          </div>
+          <div class="weather-sunset weather-grid-item">
+            <p class="weather-text">Sunset</p>
+            <i class="fa-solid fa-mountain-sun icon-sunset icon-big"></i>
+            <p class="weather-state">05:16 pm</p>
+          </div>
+          <div class="weather-uv weather-grid-item">
+            <p class="weather-text">UV Index</p>
+            <i class="fa-solid fa-sun icon-uv icon-big"></i>
+            <p class="weather-state">Low</p>
+          </div>
+          <div class="weather-visibility weather-grid-item">
+            <p class="weather-text">Visibility</p>
+            <i class="fa-regular fa-eye icon-visibility icon-big"></i>
+            <p class="weather-state">16.9 km</p>
+          </div>
+          <div class="weather-air weather-grid-item">
+            <p class="weather-text">Air Pressure</p>
+            <i class="fa-solid fa-gauge icon-air icon-big"></i>
+            <p class="weather-state">981 hPa</p>
+          </div>
+          <div class="weather-cloud weather-grid-item">
+            <p class="weather-text">Cloud Cover</p>
+            <i class="fa-solid fa-cloud icon-cloud icon-big"></i>
+            <p class="weather-state">100%</p>
+          </div>
+        </section>
+        <section class="daily-forecast">
+          <h2 class="daily-forecast-heading heading-secondary">
+            Daily Forecast
+          </h2>
+          <ul class="daily-forecast-list">
+            <li class="daily-forecast-item">
+              <p class="daily-forecast-day">Wed</p>
+              <img
+                class="daily-forecast-img"
+                src="images/icon-rain.webp"
+                alt="rain image"
+              />
+              <div class="daily-forecast-low-max">
+                <p>5°</p>
+                <p>12°</p>
+              </div>
+            </li>
+            <li class="daily-forecast-item">
+              <p class="daily-forecast-day">Thu</p>
+              <img
+                class="daily-forecast-img"
+                src="images/icon-rain.webp"
+                alt="rain image"
+              />
+              <div class="daily-forecast-low-max">
+                <p>7°</p>
+                <p>10°</p>
+              </div>
+            </li>
+            <li class="daily-forecast-item">
+              <p class="daily-forecast-day">Fri</p>
+              <img
+                class="daily-forecast-img"
+                src="images/icon-overcast.webp"
+                alt="overcast image"
+              />
+              <div class="daily-forecast-low-max">
+                <p>5°</p>
+                <p>12°</p>
+              </div>
+            </li>
+            <li class="daily-forecast-item">
+              <p class="daily-forecast-day">Sat</p>
+              <img
+                class="daily-forecast-img"
+                src="images/icon-rain.webp"
+                alt="rain image"
+              />
+              <div class="daily-forecast-low-max">
+                <p>4°</p>
+                <p>9°</p>
+              </div>
+            </li>
+            <li class="daily-forecast-item">
+              <p class="daily-forecast-day">Sun</p>
+              <img
+                class="daily-forecast-img"
+                src="images/icon-rain.webp"
+                alt="rain image"
+              />
+              <div class="daily-forecast-low-max">
+                <p>-1°</p>
+                <p>3°</p>
+              </div>
+            </li>
+            <li class="daily-forecast-item">
+              <p class="daily-forecast-day">Mon</p>
+              <img
+                class="daily-forecast-img"
+                src="images/icon-overcast.webp"
+                alt="overcast image"
+              />
+              <div class="daily-forecast-low-max">
+                <p>-2°</p>
+                <p>0°</p>
+              </div>
+            </li>
+            <li class="daily-forecast-item">
+              <p class="daily-forecast-day">Tue</p>
+              <img
+                class="daily-forecast-img"
+                src="images/icon-fog.webp"
+                alt="fog image"
+              />
+              <div class="daily-forecast-low-max">
+                <p>0°</p>
+                <p>7°</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+        <a class="btn-planning" href="/insights/insights.html">
+          <div class="planning-box">
+            <i class="fa-regular fa-lightbulb planning-icon icon-small"></i>
+            <div>
+              <p class="planning-heading">Plan Your Day</p>
+              <p class="planning-text">
+                Get personalized insights and best times to go outside
+              </p>
+            </div>
+          </div>
+          <i class="fa-solid fa-angle-right"></i>
+        </a>
+      </main>
+      <aside class="aside">
+        <section class="recommendations">
+          <div class="recommendations-heading-box">
+            <i class="fa-regular fa-lightbulb icon-small"></i>
+            <h2 class="recommendations-heading heading-secondary">
+              Smart Recommendations
+            </h2>
+          </div>
+          <ul class="recommendations-list">
+            <li class="recommendations-item">
+              <i class="fa-solid fa-shirt icon-shirt icon-small"></i>
+              <p class="recommendations-text">Heavy jacket recommended</p>
+            </li>
+            <li class="recommendations-item">
+              <i class="fa-solid fa-umbrella icon-umbrella icon-small"></i>
+              <p class="recommendations-text">
+                Rain expected - bring an umbrella
+              </p>
+            </li>
+            <li class="recommendations-item">
+              <i class="fa-solid fa-bottle-water icon-bottle icon-small"></i>
+              <p class="recommendations-text">Stay hidrated</p>
+            </li>
+          </ul>
+        </section>
+        <section class="hourly-forecast">
+          <div class="hourly-forecast-box">
+            <h1 class="hourly-forecast-heading">Hourly forecast</h1>
+            <button class="btn-hourly-forecast">
+              <p>Tuesday</p>
+              <i class="fa-solid fa-angle-down"></i>
+              <div class="days">
+                <ul class="days-list">
+                  <li class="days-item">Monday</li>
+                  <li class="days-item days-item-selected">Tuesday</li>
+                  <li class="days-item">Wednesday</li>
+                  <li class="days-item">Thursday</li>
+                  <li class="days-item">Friday</li>
+                  <li class="days-item">Saturday</li>
+                  <li class="days-item">Sunday</li>
+                </ul>
+              </div>
+            </button>
+          </div>
+          <ul class="hourly-forecast-list">
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">12 am</p>
+              </div>
+              <p class="hourly-forecast-temp">0°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">1 am</p>
+              </div>
+              <p class="hourly-forecast-temp">0°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">2 am</p>
+              </div>
+              <p class="hourly-forecast-temp">1°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">3 am</p>
+              </div>
+              <p class="hourly-forecast-temp">3°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">4 am</p>
+              </div>
+              <p class="hourly-forecast-temp">3°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">5 am</p>
+              </div>
+              <p class="hourly-forecast-temp">4°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">6 am</p>
+              </div>
+              <p class="hourly-forecast-temp">6°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">7 am</p>
+              </div>
+              <p class="hourly-forecast-temp">7°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-rain.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">8 am</p>
+              </div>
+              <p class="hourly-forecast-temp">8°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-rain.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">9 am</p>
+              </div>
+              <p class="hourly-forecast-temp">9°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-rain.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">10 am</p>
+              </div>
+              <p class="hourly-forecast-temp">10°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-partly-cloudy.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">11 am</p>
+              </div>
+              <p class="hourly-forecast-temp">11°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-partly-cloudy.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">12 pm</p>
+              </div>
+              <p class="hourly-forecast-temp">11°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">1 pm</p>
+              </div>
+              <p class="hourly-forecast-temp">12°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">2 pm</p>
+              </div>
+              <p class="hourly-forecast-temp">13°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">3 pm</p>
+              </div>
+              <p class="hourly-forecast-temp">12°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">4 pm</p>
+              </div>
+              <p class="hourly-forecast-temp">11°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">5 pm</p>
+              </div>
+              <p class="hourly-forecast-temp">10°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">6 pm</p>
+              </div>
+              <p class="hourly-forecast-temp">10°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">7 pm</p>
+              </div>
+              <p class="hourly-forecast-temp">9°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">8 pm</p>
+              </div>
+              <p class="hourly-forecast-temp">8°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">9 pm</p>
+              </div>
+              <p class="hourly-forecast-temp">7°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-overcast.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">10 pm</p>
+              </div>
+              <p class="hourly-forecast-temp">7°</p>
+            </li>
+            <li class="hourly-forecast-item">
+              <div class="hourly-forecast-item-box">
+                <img
+                  class="hourly-forecast-icon"
+                  src="images/icon-partly-cloudy.webp"
+                  alt="overcast icon"
+                />
+                <p class="hourly-forecast-text">11 pm</p>
+              </div>
+              <p class="hourly-forecast-temp">6°</p>
+            </li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+  </body>
+</html>
